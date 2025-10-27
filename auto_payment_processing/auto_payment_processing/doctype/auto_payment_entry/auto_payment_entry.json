@@ -1,0 +1,570 @@
+{
+ "actions": [],
+ "autoname": "SPE-.DD.-.MM.-.YYYY.-.####.",
+ "creation": "2024-01-10 15:10:24.179554",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_tab",
+  "section_break_ey2i",
+  "job_run_time",
+  "section_break_nncy",
+  "company",
+  "report_date",
+  "finance_book",
+  "cost_center",
+  "business_unit",
+  "business_division",
+  "column_break_mfwy",
+  "ageing_based_on",
+  "range",
+  "payment_terms_template",
+  "po_type",
+  "due_date",
+  "child_project",
+  "column_break_ztuy",
+  "party",
+  "supplier_group",
+  "party_type",
+  "party_account",
+  "branch",
+  "books_of_accounts",
+  "approval_section_section",
+  "creator",
+  "creator_name",
+  "created_on_date",
+  "column_break_setl",
+  "reviewer",
+  "reviewer_name",
+  "reviewed_on_date",
+  "column_break_stb2",
+  "approver",
+  "approver_name",
+  "approved_on_date",
+  "transaction_details_section",
+  "company_bank_account",
+  "company_bank_account_name",
+  "company_bank_account_no",
+  "company_account",
+  "column_break_hfoa",
+  "payment_date",
+  "fiscal_year",
+  "pe_creation_status",
+  "file_details_section",
+  "payment_file",
+  "payment_file_uploaded",
+  "reverse_mis_file_name",
+  "column_break_prrr",
+  "reverse_mis_file",
+  "reverse_mis_file_fetched",
+  "select_vouchers_section",
+  "staging_vouchers",
+  "approve",
+  "staging_voucher_totals_section",
+  "staging_total_grand_total",
+  "column_break_rfil",
+  "staging_total_outstanding",
+  "column_break_qksl",
+  "staging_total_allocated",
+  "selected_voucher_details_section",
+  "selected_vouchers",
+  "amended_from",
+  "selected_voucher_totals_section",
+  "selected_total_grand_total",
+  "column_break_qgoq",
+  "selected_total_outstanding",
+  "column_break_pzlc",
+  "selected_total_allocated",
+  "activity_tab",
+  "activity_list"
+ ],
+ "fields": [
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_ey2i",
+   "fieldtype": "Section Break",
+   "label": "Job Details"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Cost Center",
+   "options": "Cost Center",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "finance_book",
+   "fieldtype": "Link",
+   "label": "Finance Book",
+   "options": "Finance Book",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party_account",
+   "fieldtype": "Link",
+   "label": "Payable Account",
+   "options": "Account",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Data",
+   "label": "Party",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ztuy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "party_type",
+   "fieldtype": "Data",
+   "label": "Party Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mfwy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_run_time",
+   "fieldtype": "Datetime",
+   "label": "Job Run Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ageing_based_on",
+   "fieldtype": "Select",
+   "label": "Ageing Based On",
+   "options": "\nPosting Date\nDue Date\nSupplier Invoice Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approve",
+   "fieldtype": "Button",
+   "label": "Approve"
+  },
+  {
+   "fieldname": "column_break_hfoa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval: doc.dostatus != 0",
+   "fieldname": "approval_section_section",
+   "fieldtype": "Section Break",
+   "label": "Approval Section"
+  },
+  {
+   "fieldname": "creator",
+   "fieldtype": "Link",
+   "label": "Creator",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "creator_name",
+   "fieldtype": "Data",
+   "label": "Creator Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "created_on_date",
+   "fieldtype": "Date",
+   "label": "Created on Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_setl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reviewer",
+   "fieldtype": "Link",
+   "label": "Reviewer",
+   "options": "User"
+  },
+  {
+   "fetch_from": "reviewer.full_name",
+   "fieldname": "reviewer_name",
+   "fieldtype": "Data",
+   "label": "Reviewer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reviewed_on_date",
+   "fieldtype": "Date",
+   "label": "Reviewed on Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_stb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approver",
+   "fieldtype": "Link",
+   "label": "Approver",
+   "options": "User"
+  },
+  {
+   "fetch_from": "approver.full_name",
+   "fieldname": "approver_name",
+   "fieldtype": "Data",
+   "label": "Approver Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_on_date",
+   "fieldtype": "Date",
+   "label": "Approved on Date",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_nncy",
+   "fieldtype": "Section Break",
+   "label": "Filters"
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Payment Date",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "payment_file",
+   "fieldtype": "Attach",
+   "label": "Payment File",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transaction_details_section",
+   "fieldtype": "Tab Break",
+   "label": "Transaction Details"
+  },
+  {
+   "collapsible_depends_on": "eval: doc.docstatus != 0",
+   "fieldname": "select_vouchers_section",
+   "fieldtype": "Section Break",
+   "label": "Select Vouchers"
+  },
+  {
+   "fetch_from": "bank.account_name",
+   "fieldname": "company_bank_account_name",
+   "fieldtype": "Data",
+   "label": "Company Bank Account Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company_bank_account",
+   "fieldtype": "Link",
+   "label": "Company Bank Account",
+   "link_filters": "[[\"Bank Account\",\"company\",\"=\",\"eval:doc.company\"],[\"Bank Account\",\"disabled\",\"=\",0],[\"Bank Account\",\"is_company_account\",\"=\",1]]",
+   "options": "Bank Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Link",
+   "label": "Fiscal Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "selected_voucher_details_section",
+   "fieldtype": "Section Break",
+   "label": "Selected Voucher Details"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "allow_on_submit": 1,
+   "fieldname": "selected_vouchers",
+   "fieldtype": "Table",
+   "label": "Selected Vouchers",
+   "mandatory_depends_on": "eval: doc.payment_file_uploaded == 1",
+   "options": "Selected Vouchers"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "staging_vouchers",
+   "fieldtype": "Table",
+   "label": "\u2060\u2060Payable Details",
+   "options": "Staging Voucher"
+  },
+ 
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Auto Payment Entry",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "company_bank_account.bank_account_no",
+   "fieldname": "company_bank_account_no",
+   "fieldtype": "Data",
+   "label": "Company Bank Account No",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "activity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Activity"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "activity_list",
+   "fieldtype": "Table",
+   "label": "Activity List",
+   "options": "Activity List",
+   "read_only": 1
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "range",
+   "fieldtype": "Data",
+   "label": "Ageing Range",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_terms_template",
+   "fieldtype": "Link",
+   "label": "Payment Terms Template",
+   "options": "Payment Terms Template",
+   "read_only": 1
+  },
+  {
+   "fieldname": "supplier_group",
+   "fieldtype": "Data",
+   "label": "Supplier Group",
+   "read_only": 1
+  },
+  {
+   "fieldname": "file_details_section",
+   "fieldtype": "Section Break",
+   "label": "File Details"
+  },
+  {
+   "fieldname": "column_break_prrr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "reverse_mis_file",
+   "fieldtype": "Attach Image",
+   "label": "Reverse MIS file",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "reverse_mis_file_fetched",
+   "fieldtype": "Check",
+   "label": "Reverse MIS file fetched",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "payment_file_uploaded",
+   "fieldtype": "Check",
+   "label": "Payment File Uploaded",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "reverse_mis_file_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Reverse MIS file name",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fetch_from": "company_bank_account.account",
+   "fieldname": "company_account",
+   "fieldtype": "Link",
+   "label": "Company Account",
+   "link_filters": "[[\"Account\",\"company\",\"=\",\"eval:doc.company\"]]",
+   "options": "Account",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Pending",
+   "fieldname": "pe_creation_status",
+   "fieldtype": "Select",
+   "label": "PE Creation Status",
+   "options": "Pending\nCompleted\nPartially Failed\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "staging_voucher_totals_section",
+   "fieldtype": "Section Break",
+   "label": "Staging Voucher Totals"
+  },
+  {
+   "fieldname": "column_break_rfil",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qksl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "selected_voucher_totals_section",
+   "fieldtype": "Section Break",
+   "label": "Selected Voucher Totals"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "selected_total_grand_total",
+   "fieldtype": "Currency",
+   "label": "Total Grand Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qgoq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "selected_total_outstanding",
+   "fieldtype": "Currency",
+   "label": "Total Outstanding",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pzlc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "selected_total_allocated",
+   "fieldtype": "Currency",
+   "label": "Total Allocated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "staging_total_grand_total",
+   "fieldtype": "Currency",
+   "label": "Total Grand Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "staging_total_outstanding",
+   "fieldtype": "Currency",
+   "label": "Total Outstanding",
+   "read_only": 1
+  },
+  {
+   "fieldname": "staging_total_allocated",
+   "fieldtype": "Currency",
+   "label": "Total Allocated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "business_unit",
+   "fieldtype": "Data",
+   "label": "Business Unit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "business_division",
+   "fieldtype": "Data",
+   "label": "Business Division",
+   "read_only": 1
+  },
+  {
+   "fieldname": "po_type",
+   "fieldtype": "Data",
+   "label": "PO Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "child_project",
+   "fieldtype": "Data",
+   "label": "Child Project",
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "books_of_accounts",
+   "fieldtype": "Data",
+   "label": "Books of Accounts",
+   "read_only": 1
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Payment Entry",
+   "link_fieldname": "custom_auto_payment_reference"
+  }
+ ],
+ "modified": "2025-07-17 18:56:09.340831",
+ "modified_by": "Administrator",
+ "module": "Auto Payment Processing",
+ "name": "Auto Payment Entry",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

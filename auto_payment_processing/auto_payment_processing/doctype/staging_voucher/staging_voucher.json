@@ -1,0 +1,331 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-02-17 12:18:45.627670",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "party_details_section",
+  "party",
+  "party_account",
+  "account_currency",
+  "address",
+  "city",
+  "pin_code",
+  "column_break_tqvt",
+  "party_type",
+  "supplier_name",
+  "supplier_group",
+  "reconciliation_status",
+  "email_id",
+  "mobile_no",
+  "voucher_details_section",
+  "voucher_type",
+  "voucher_no",
+  "supplier_invoice_no",
+  "posting_date",
+  "cost_center",
+  "invoice_amount_without_tax",
+  "invoice_grand_total",
+  "age",
+  "column_break_jyex",
+  "invoiced",
+  "invoiced_in_account_currency",
+  "paid",
+  "paid_in_account_currency",
+  "credit_note",
+  "credit_note_in_account_currency",
+  "outstanding",
+  "outstanding_in_account_currency",
+  "total_due",
+  "accounting_dimension_section",
+  "lob",
+  "circle",
+  "column_break_hvsc",
+  "site",
+  "payment_details_section",
+  "beneficiary_bank_account",
+  "beneficiary_bank_account_name",
+  "bank_name",
+  "bank_account_no",
+  "ifsc",
+  "column_break_totb",
+  "allocated_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "voucher_details_section",
+   "fieldtype": "Section Break",
+   "label": "Voucher Details"
+  },
+  {
+   "fieldname": "voucher_type",
+   "fieldtype": "Data",
+   "label": "Voucher Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "voucher_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Voucher No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party_details_section",
+   "fieldtype": "Section Break",
+   "label": "Party Details"
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Party",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party_type",
+   "fieldtype": "Data",
+   "label": "Party Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jyex",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_tqvt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "party_account",
+   "fieldtype": "Link",
+   "label": "Party Account",
+   "options": "Account",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_currency",
+   "fieldtype": "Data",
+   "label": "Account Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "supplier_name",
+   "fieldtype": "Data",
+   "label": "Supplier Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "supplier_group",
+   "fieldtype": "Link",
+   "label": "Supplier Group",
+   "options": "Supplier Group",
+   "read_only": 1
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_due",
+   "fieldtype": "Currency",
+   "label": "Total Due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center",
+   "read_only": 1
+  },
+  {
+   "fieldname": "invoice_grand_total",
+   "fieldtype": "Currency",
+   "label": "Invoice Grand Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "invoiced",
+   "fieldtype": "Currency",
+   "label": "Invoiced",
+   "read_only": 1
+  },
+  {
+   "fieldname": "invoiced_in_account_currency",
+   "fieldtype": "Currency",
+   "label": "Invoiced in account currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paid",
+   "fieldtype": "Currency",
+   "label": "Paid",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paid_in_account_currency",
+   "fieldtype": "Currency",
+   "label": "Paid in account currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "credit_note",
+   "fieldtype": "Currency",
+   "label": "Credit Note",
+   "read_only": 1
+  },
+  {
+   "fieldname": "credit_note_in_account_currency",
+   "fieldtype": "Currency",
+   "label": "Credit note in account currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "outstanding",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Outstanding",
+   "read_only": 1
+  },
+  {
+   "fieldname": "outstanding_in_account_currency",
+   "fieldtype": "Currency",
+   "label": "Outstanding in account currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No.",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "fieldname": "allocated_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Allocated Amount"
+  },
+  {
+   "fieldname": "beneficiary_bank_account",
+   "fieldtype": "Link",
+   "label": "Beneficiary Bank Account",
+   "link_filters": "[[\"Bank Account\",\"party\",\"=\",\"eval:doc.party\"],[\"Bank Account\",\"disabled\",\"=\",0],[\"Bank Account\",\"is_company_account\",\"=\",0]]",
+   "options": "Bank Account",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "beneficiary_bank_account.account_name",
+   "fieldname": "beneficiary_bank_account_name",
+   "fieldtype": "Data",
+   "label": "Beneficiary Bank Account Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_totb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "beneficiary_bank_account.bank",
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "beneficiary_bank_account.custom_ifsc",
+   "fieldname": "ifsc",
+   "fieldtype": "Data",
+   "label": "IFSC",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "beneficiary_bank_account.bank_account_no",
+   "fieldname": "bank_account_no",
+   "fieldtype": "Data",
+   "label": "Bank Account No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "accounting_dimension_section",
+   "fieldtype": "Section Break",
+   "label": "Accounting Dimension"
+  },
+ 
+  {
+   "fieldname": "column_break_hvsc",
+   "fieldtype": "Column Break"
+  },
+ 
+  {
+   "fieldname": "reconciliation_status",
+   "fieldtype": "Data",
+   "label": "Reconciliation Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "invoice_amount_without_tax",
+   "fieldtype": "Currency",
+   "label": "Invoice Amount without tax",
+   "read_only": 1
+  },
+  {
+   "fieldname": "supplier_invoice_no",
+   "fieldtype": "Data",
+   "label": "Supplier Invoice No",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-03-12 12:34:30.041786",
+ "modified_by": "Administrator",
+ "module": "Auto Payment Processing",
+ "name": "Staging Voucher",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

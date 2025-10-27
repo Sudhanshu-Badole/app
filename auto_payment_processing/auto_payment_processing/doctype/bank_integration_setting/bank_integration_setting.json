@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-02-18 15:51:27.704256",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "private_server_details_section",
+  "enabled",
+  "server_ip",
+  "username",
+  "password",
+  "column_break_bspr",
+  "upload_folder",
+  "receive_folder",
+  "email_list",
+  "send_consolidated_mail_to_party",
+  "company_wise_file_name_section",
+  "file_names",
+  "encryption_details_section",
+  "encryption_key"
+ ],
+ "fields": [
+  {
+   "fieldname": "encryption_details_section",
+   "fieldtype": "Section Break",
+   "label": "Encryption Details"
+  },
+  {
+   "fieldname": "encryption_key",
+   "fieldtype": "Password",
+   "label": "Encryption Key "
+  },
+  {
+   "fieldname": "private_server_details_section",
+   "fieldtype": "Section Break",
+   "label": "Private Server Details"
+  },
+  {
+   "fieldname": "server_ip",
+   "fieldtype": "Data",
+   "label": "Server IP"
+  },
+  {
+   "fieldname": "username",
+   "fieldtype": "Data",
+   "label": "Username"
+  },
+  {
+   "fieldname": "password",
+   "fieldtype": "Password",
+   "label": "Password"
+  },
+  {
+   "fieldname": "column_break_bspr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upload_folder",
+   "fieldtype": "Data",
+   "label": "Upload Folder"
+  },
+  {
+   "fieldname": "receive_folder",
+   "fieldtype": "Data",
+   "label": "Receive Folder"
+  },
+  {
+   "fieldname": "email_list",
+   "fieldtype": "Table MultiSelect",
+   "label": "Email List",
+   "options": "User Email List"
+  },
+  {
+   "default": "0",
+   "fieldname": "send_consolidated_mail_to_party",
+   "fieldtype": "Check",
+   "label": "Send Consolidated Mail to Party"
+  },
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "company_wise_file_name_section",
+   "fieldtype": "Section Break",
+   "label": "Company Wise File Name"
+  },
+  {
+   "fieldname": "file_names",
+   "fieldtype": "Table",
+   "options": "Company Wise File Name"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-03-17 12:14:52.238635",
+ "modified_by": "Administrator",
+ "module": "Auto Payment Processing",
+ "name": "Bank Integration Setting",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
